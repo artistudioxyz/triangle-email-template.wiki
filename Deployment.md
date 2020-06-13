@@ -1,5 +1,6 @@
 # Deployment to Wordpress Plugin Directory
-* Clean working svn : `svn st "$Resources" | grep '^?' | sed 's_^?       \(.*\)$_svn add "\1"_g' | sh`
+* SVN add untracked files : `svn st "$Resources" | grep '^?' | sed 's_^?       \(.*\)$_svn add "\1"_g' | sh`
+* SVN remove tracked inexists files : `svn st "$Resources" | grep '^!' | sed 's_^!       \(.*\)$_svn rm  "\1"_g' | sh`
 * Checkin Commit : `svn ci -m "branch: messages"`
 
 # References 
