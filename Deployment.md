@@ -1,4 +1,4 @@
-# Code References
+# Deployment to Wordpress Plugin Directory
 * Clean working svn : `svn st "$Resources" | grep '^?' | sed 's_^?       \(.*\)$_svn add "\1"_g' | sh`
 * Checkin : `svn ci -m "branch: messages"`
 
