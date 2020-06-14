@@ -18,6 +18,12 @@ To modify your layout (Rows and Elements) we provide you with "Setting Modal" <b
 ![Setting Modal](https://i.imgur.com/qOhrUhw.jpg)
 * Add id and CSS to your layout by typing it into the attributes fields
 * Style your layout by changing the background, margin, and padding
+
 ## Element Only Setting
 * We have provided you with the build-in editor to let you write your own content or HTML code. <br /> ![Element Editor](https://i.imgur.com/NL0iXHM.jpg)
 * Under the element style section we also add "Column Size" to make it easier for you to set up an email template grid. <br /> ![Element Grid](https://i.imgur.com/DPCs4oZ.jpg)
+
+# Advanced Setting
+Developer? We got your cover!
+* Enable code editor on setting page <br /> ![Option Code Editor](https://i.imgur.com/SOp9Lar.jpg)
+* Modify and write your custom HTML code into the body of your email <br /> ![Code Editor](https://i.imgur.com/58kqajE.jpg)
